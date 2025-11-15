@@ -21,7 +21,7 @@ Console-based program that solves the Traveling Salesman Problem (TSP) for five 
   - Brute-force permutation generation
   - Modular C++ program design
 
-  ---
+---
 
 ## Installation:
 1. Clone the repository
@@ -35,6 +35,7 @@ make
 ```
 
 ---
+
 ## Usage
 After compiling the program, run it from the console:
 ```bash
