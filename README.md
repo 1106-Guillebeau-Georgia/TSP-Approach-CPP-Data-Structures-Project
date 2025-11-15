@@ -22,19 +22,19 @@ Console-based program that solves the Traveling Salesman Problem (TSP) for five 
   - Modular C++ program design
 
   ---
-  
-  ## Installation:
-  1. Clone the repository
-  ```bash
-  git clone https://github.com/1106-Guillebeau-Georgia/TSP-Approach-CPP-Data-Structures-Project.git
-  ```
-  
-  2. Compile the program
-  ```bash
-  make
-  ```
 
-  ---
+## Installation:
+1. Clone the repository
+```bash
+git clone https://github.com/1106-Guillebeau-Georgia/TSP-Approach-CPP-Data-Structures-Project.git
+```
+  
+2. Compile the program
+```bash
+make
+```
+
+---
 ## Usage
 After compiling the program, run it from the console:
 ```bash
